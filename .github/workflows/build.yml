@@ -26,7 +26,7 @@ jobs:
         run: |
           cd ~/openwrt
           ./scripts/feeds update -a
-          while read name hash; do git -C feeds/$name checkout "$hash"; done < $GITHUB_WORKSPACE/feeds-pins.txt
+          while read name hash; do git -C feeds/$name fetch --depth 1 origin "$hash" && git -C feeds/$name checkout "$hash"; done < $GITHUB_WORKSPACE/feeds-pins.txt
           ./scripts/feeds install -a
       - name: Config
         run: |
