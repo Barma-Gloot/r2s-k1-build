@@ -1,4 +1,4 @@
-# OpenWrt for Orange Pi R2S (SpacemiT K1) — build recipe
+# OpenWrt for Orange Pi R2S (SpacemiT K1)
 
 *[English](#english) | [Русский](#русский)*
 
@@ -7,7 +7,7 @@
 <a name="english"></a>
 ## English
 
-This repository contains **only the build recipe**, not the OpenWrt source tree. GitHub Actions clones upstream, applies the recipe and builds an image for the **Orange Pi R2S (SpacemiT K1, RISC-V)**.
+OpenWrt firmware for the **Orange Pi R2S (SpacemiT K1, RISC-V)**, built with GitHub Actions from the upstream source plus the small set of changes stored in this repository (the OpenWrt source tree itself is not included).
 
 Base: the upstream-bound target from [openwrt/openwrt#23231](https://github.com/openwrt/openwrt/pull/23231) (`spacemit/k1`, author dhewg), branch `spacemit` of [dhewg/openwrt](https://github.com/dhewg/openwrt). It replaces the earlier vendor-tree fork ([Barma-Gloot/immortalwrt-orangepi-r2s](https://github.com/Barma-Gloot/immortalwrt-orangepi-r2s)).
 
@@ -61,7 +61,7 @@ The image was flashed from an Ubuntu PC: RAM-boot over `fastboot`, then `update-
 <a name="русский"></a>
 ## Русский
 
-В репозитории хранится **только рецепт сборки**, без дерева исходников OpenWrt. GitHub Actions клонирует апстрим, применяет рецепт и собирает образ для **Orange Pi R2S (SpacemiT K1, RISC-V)**.
+Прошивка OpenWrt для **Orange Pi R2S (SpacemiT K1, RISC-V)**, собираемая в GitHub Actions из исходников апстрима с небольшим набором изменений, которые хранятся в этом репозитории (само дерево исходников OpenWrt в него не входит).
 
 База: таргет `spacemit/k1` из [openwrt/openwrt#23231](https://github.com/openwrt/openwrt/pull/23231) (автор dhewg), ветка `spacemit` репозитория [dhewg/openwrt](https://github.com/dhewg/openwrt). Заменяет прежний форк на вендорском дереве ([Barma-Gloot/immortalwrt-orangepi-r2s](https://github.com/Barma-Gloot/immortalwrt-orangepi-r2s)).
 
